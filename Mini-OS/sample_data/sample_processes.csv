@@ -1,0 +1,5 @@
+PID,Arrival,Burst,Priority
+VS Code,0,7,3
+Chrome,2,3,1
+Spotify,3,1,2
+Copilot,4,2,4
